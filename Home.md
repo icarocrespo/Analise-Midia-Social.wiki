@@ -4,4 +4,4 @@
 
 [O código](https://github.com/icarocrespo/Analise-Midia-Social/wiki/O-c%C3%B3digo)
 
-[Resultados]()
+[Resultados](https://github.com/icarocrespo/Analise-Midia-Social/wiki/Resultados)
