@@ -2,6 +2,6 @@
 
 [Tecnologias e linguagem](https://github.com/icarocrespo/Analise-Midia-Social/wiki/Tecnologia-e-linguagem)
 
-[Como acessar]()
+[O código]()
 
 [Resultados]()
