@@ -6,6 +6,8 @@
 
 4. Em relação à polaridade, quais são os _tweets_ que apresentam polaridades mais negativas?
 
+5. Qual a média de sentimento dos _tweets_ que contam com a #winx?
+
 5. Quais outras _hashtags_ podem ser encontradas nos _tweets_ que falam sobre #winx?
 
 6. Quais são os _retweets_ mais populares que falam sobre #winx?
