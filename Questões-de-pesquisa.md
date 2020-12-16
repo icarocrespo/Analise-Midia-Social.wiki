@@ -2,9 +2,11 @@
 
 2. Durante o primeiro dia, em suma, sobre o que os _tweets_ falavam da #winx? Quais foram as palavras que mais apareceram?
 
-3. Os tweets da _hashtag_ #winx conta com um número maior de_ scores_ positivos ou negativos?
+3. Tratando-se de polaridade, quais são os _tweets_ que apresentam polaridades mais positivas?
 
-4. Quais outras hashtags podem ser encontradas nos _tweets_ que falam sobre #winx?
+4. Em relação à polaridade, quais são os _tweets_ que apresentam polaridades mais negativas?
 
-5. Quais são os _retweets_ mais populares que falam sobre #winx?
+5. Quais outras _hashtags_ podem ser encontradas nos _tweets_ que falam sobre #winx?
+
+6. Quais são os _retweets_ mais populares que falam sobre #winx?
 
