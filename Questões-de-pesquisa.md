@@ -13,4 +13,3 @@
 7. Quais outras _hashtags_ podem ser encontradas nos _tweets_ que falam sobre #winx?
 
 8. Quais são os _retweets_ mais populares que falam sobre #winx?
-
